@@ -20,8 +20,8 @@
 - Paso 7:
   - [[07a-Aplicacion-Normativa]]
   - [[07b-Molde-Caracterizacion-Proceso]]
-  - [[07c-Proceso-Definicion-Requisitos.md]]
-  - [[07d-Proceso-Evaluacion-Control.md]]
+  - [[07c-Proceso-Definicion-Requisitos]]
+  - [[07d-Proceso-Evaluacion-Control]]
 - Paso 8:
   - [[08a-PMP]]
   - [[08b-Contrato]]
